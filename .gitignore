@@ -1,0 +1,16 @@
+# Raw shop data: contains customer names, phone numbers, emails and call transcripts.
+# Never commit it.
+data/
+
+# Secrets
+*.env
+kipos.env*
+.env*
+
+# Clutter
+.DS_Store
+__pycache__/
+*.pyc
+*.textClipping
+.venv/
+venv/
