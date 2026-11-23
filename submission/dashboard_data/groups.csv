@@ -1,0 +1,9 @@
+key,month,group,delivered,late,late_pct
+2026-09|Bank transfer,2026-09,Bank transfer,177,115,65.0
+2026-09|Big item,2026-09,Big item,13,12,92.3
+2026-09|Cash on delivery,2026-09,Cash on delivery,208,21,10.1
+2026-09|Card,2026-09,Card,683,40,5.9
+2026-10|Bank transfer,2026-10,Bank transfer,225,138,61.3
+2026-10|Big item,2026-10,Big item,30,30,100.0
+2026-10|Cash on delivery,2026-10,Cash on delivery,252,38,15.1
+2026-10|Card,2026-10,Card,696,33,4.7

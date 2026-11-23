@@ -1,0 +1,8 @@
+cause,late_orders,share_pct,low_pct,high_pct
+Bank transfer wait,100.6,42.1,36.5,47.4
+Slow courier trip,37.2,15.6,11.4,19.7
+Missed 15:00 pickup,31.2,13.1,10.4,15.7
+Big items,30.0,12.6,8.8,16.7
+Other failed delivery,19.6,8.2,5.1,11.9
+Slow phone or Viber entry,10.8,4.5,2.8,6.2
+Wrong phone number,9.7,4.0,2.0,6.6
