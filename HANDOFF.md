@@ -1,13 +1,22 @@
 # Handoff: Kipos Home late orders (Team 3, ΔΕΔ347)
 
-Last updated 3 Dec 2026. Read this first if you're picking the work up, whether you're a teammate or a new Claude session.
+Last updated 3 Dec 2026 (evening). Read this first if you're picking the work up, whether you're a teammate or a new Claude session.
 
-## Current status (3 Dec 2026)
+## Current status (3 Dec 2026, evening)
 
-- **Final presentation: 4 Dec 2026 (tomorrow).** **v2 PDF made 3 Dec:** `submission/Kipos_Team3_Recommendation_v2.pdf` (7 pages: recommendation, plan and money, Black Week sale with the sale-week plan, what changed since v1, both process diagrams, method and assumptions). Built by `submission/build_v2.py` with the final 3 Dec data. It presents the sale-week plan as our proposal, so **the team still has to agree it**. It links the v2 dashboard, which is public.
-- **New v2 dashboard made 3 Dec:** https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL ("Kipos Late Orders"). It uses the final 3 Dec data and includes the full cost and benefit analysis. **Public since 3 Dec (anyone with the link; checked 3 Dec).** The v1 dashboard (`…BaS7nyqXyJKig5mUdXyLsW`) is unchanged, as the baseline. Decide which link goes to the final upload.
-- **Final data saved 3 Dec, 14:10** (`data/snapshot-2026-12-03/`), all 357 calls transcribed, and compared with 29 Nov. See "Update 3 Dec 2026" below. **Use these figures for v2.** The team hasn't reviewed the sale conclusions or the sale-week proposal yet.
-- **The v1 upload is still unconfirmed.** The deadline has passed and nobody has recorded whether, when or by whom it was uploaded.
+- **Final presentation and submission: 4 Dec 2026 (tomorrow).** The team submits three things, all ready:
+
+  | What | Where | Status |
+  |---|---|---|
+  | v2 PDF | `submission/Kipos_Team3_Recommendation_v2.pdf` ([on GitHub](https://github.com/andreasmestanas/kipos-late-orders/blob/main/submission/Kipos_Team3_Recommendation_v2.pdf)) | Ready. 7 pages, final 3 Dec data |
+  | Dashboard | https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL ("Kipos Late Orders") | Public (anyone with the link, checked twice on 3 Dec) |
+  | Repo | https://github.com/andreasmestanas/kipos-late-orders | Public since 3 Dec, 9 dated steps, README |
+
+- **v2 PDF:** recommendation, plan and money, Black Week sale with the sale-week plan, what changed since v1 (page 4), both process diagrams, method and assumptions. Built by `submission/build_v2.py`. **No team names, by decision (3 Dec).** It presents the sale-week plan as the team's proposal, so **the team still has to agree it** before presenting.
+- **v2 dashboard:** final 3 Dec data and the full cost and benefit analysis. It replaces the v1 link for the final upload. An offline copy is in `submission/Kipos_Team3_Dashboard_v2.html`. The v1 dashboard (`…BaS7nyqXyJKig5mUdXyLsW`) and v1 PDF are unchanged, as the baseline.
+- **Still to do:** agree the sale-week plan; open the dashboard link once in a private browser window; upload the three items, then record here who uploaded them and when.
+- **The v1 upload (24 Nov) is still unconfirmed.** Nobody has recorded whether, when or by whom it was uploaded.
+- **Final data:** saved 3 Dec, 14:10 (`data/snapshot-2026-12-03/`), all 357 calls transcribed. See "Update 3 Dec 2026" below.
 
 ### v1 submission notes (written 24 Nov)
 
@@ -260,7 +269,11 @@ Not proposed for the sale: 17:00 pickup, depot drive (€15 a day), van, or Nico
 - [ ] Agree Stage 1 and the sale-week add-on as a team.
 - [x] Build the v2 dashboard with the final data and the cost and benefit analysis (done 3 Dec).
 - [x] Share the v2 dashboard (public since 3 Dec).
-- [ ] Test the v2 dashboard link in a private browser window, and decide whether it replaces the v1 link in the final upload.
+- [x] Save an offline copy of the v2 dashboard (done 3 Dec).
+- [x] Make the GitHub repo, add the teammates and make it public (done 3 Dec).
+- [x] Decide the final upload: v2 PDF, v2 dashboard link and the GitHub repo (decided 3 Dec).
+- [ ] Test the v2 dashboard link in a private browser window.
+- [ ] Upload the final submission (4 Dec) and record who uploaded it and when.
 - [x] Make v2 of the PDF (`build_v2.py`) and list what changed since v1 and why (done 3 Dec, page 4). v1 unchanged.
 - [x] Team names: not needed (decided 3 Dec).
 - [x] Publish a full findings page with the no-extra-pay cost and benefit (done 21 Nov).
@@ -276,9 +289,9 @@ Not proposed for the sale: 17:00 pickup, depot drive (€15 a day), van, or Nico
 - **Public repo since 3 Dec:** https://github.com/andreasmestanas/kipos-late-orders. It's submitted together with the v2 PDF and the v2 dashboard link. **Teammates with write access (all accepted 3 Dec):** skoulloupa1, michael-kalli-maker, kyriakos1235.
 - Before it went public, the whole history was checked for data files, keys, phones and emails (none found), and the commit email was changed to GitHub's private noreply address. This repo's git setting now uses that address, so keep it that way. Anyone who downloaded the repo before 3 Dec 13:10 should download it again.
 - **It has its own git folder in `project/`,** separate from the parent `bpa347` slides repo. Commits are OK here; the parent repo still gets no commits.
-- **One commit per step (1 to 7).** Each is dated when its files were last changed. Earlier drafts of a file weren't saved, so each commit holds the final version of its files.
+- **One commit per step (1 to 9), plus small follow-up commits.** Steps 1–7 are dated when their files were last changed; earlier drafts weren't saved, so each commit holds the final version of its files. Step 8 is the v2 PDF and step 9 the offline v2 dashboard. The README's table lists all nine.
 - **`data/` is ignored on purpose** (personal data). Before committing, check with `git status` that nothing from `data/` or any `.env` file shows up.
-- To add later work (such as the v2 PDF): `git add <files>`, `git commit -m "Step 8: ..."`, `git push`.
+- To add later work (such as slides): `git add <files>`, `git commit -m "Step 10: ..."`, `git push`, and add a row to the README's steps table. The repo is public, so never commit anything from `data/`.
 
 ## Watch out
 
