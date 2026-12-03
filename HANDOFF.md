@@ -272,7 +272,7 @@ Not proposed for the sale: 17:00 pickup, depot drive (€15 a day), van, or Nico
 
 ## GitHub repository (3 Dec 2026)
 
-- **Private repo:** https://github.com/andreasmestanas/kipos-late-orders. It's for the course submission. Add the teacher or teammates as collaborators (Settings → Collaborators) if they need to open it.
+- **Private repo:** https://github.com/andreasmestanas/kipos-late-orders. **Teammates invited 3 Dec with write access:** skoulloupa1, michael-kalli-maker, kyriakos1235 (each must accept the invite). It's for the course submission. Add the teacher or teammates as collaborators (Settings → Collaborators) if they need to open it.
 - **It has its own git folder in `project/`,** separate from the parent `bpa347` slides repo. Commits are OK here; the parent repo still gets no commits.
 - **One commit per step (1 to 7).** Each is dated when its files were last changed. Earlier drafts of a file weren't saved, so each commit holds the final version of its files.
 - **`data/` is ignored on purpose** (personal data). Before committing, check with `git status` that nothing from `data/` or any `.env` file shows up.
