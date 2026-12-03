@@ -4,7 +4,7 @@ Last updated 3 Dec 2026 (evening). Read this first if you're picking the work up
 
 ## Current status (3 Dec 2026, evening)
 
-- **Final presentation and submission: 4 Dec 2026 (tomorrow).** The team submits three things, all ready:
+- **Final upload deadline: Thursday 3 Dec 2026, 23:59** (the upload page says so; earlier notes wrongly said 4 Dec). One member uploads for the whole team. The form asks for the PDF (at most 20 MB), **the repository as a zip with the final version only (at most 50 MB)**, and the dashboard address. The zip is `bpa347/Kipos_Team3_Repository.zip` (remade 3 Dec 17:38 from commit cee8092: no `data/`, no git history, checked for personal data and keys). **It leaves out the v1 files** (v1 PDF, v1 dashboard copy, `build_v1.py`, `build_dashboard_data.py`, `dashboard_data/`) so it holds the final version only. Its README, `requirements.txt` and a comment in `build_v2.py` were changed to match and point to GitHub for v1. The repo itself and GitHub are unchanged. The team submits three things, all ready:
 
   | What | Where | Status |
   |---|---|---|
@@ -12,9 +12,11 @@ Last updated 3 Dec 2026 (evening). Read this first if you're picking the work up
   | Dashboard | https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL ("Kipos Late Orders") | Public (anyone with the link, checked twice on 3 Dec) |
   | Repo | https://github.com/andreasmestanas/kipos-late-orders | Public since 3 Dec, 9 dated steps, README |
 
-- **v2 PDF:** recommendation, plan and money, Black Week sale with the sale-week plan, what changed since v1 (page 4), both process diagrams, method and assumptions. Built by `submission/build_v2.py`. **No team names, by decision (3 Dec).** It presents the sale-week plan as the team's proposal, so **the team still has to agree it** before presenting.
+- **v2 PDF:** recommendation, plan and money, Black Week sale with the sale-week plan, what changed since v1 (page 4), both process diagrams, method and assumptions. Built by `submission/build_v2.py`. **No team names, by decision (3 Dec).** It presents the sale-week plan as the team's proposal, and the team agreed it before the upload (3 Dec).
 - **v2 dashboard:** final 3 Dec data and the full cost and benefit analysis. It replaces the v1 link for the final upload. An offline copy is in `submission/Kipos_Team3_Dashboard_v2.html`. The v1 dashboard (`…BaS7nyqXyJKig5mUdXyLsW`) and v1 PDF are unchanged, as the baseline.
-- **Still to do:** agree the sale-week plan; open the dashboard link once in a private browser window; upload the three items, then record here who uploaded them and when.
+- **Final version uploaded by Andreas on 3 Dec 2026, by about 17:51 Cyprus time** (before the 23:59 deadline): `Kipos_Team3_Recommendation_v2.pdf`, `Kipos_Team3_Repository.zip` (final version only, no v1 files) and the dashboard address https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL. Copies of what was uploaded are on Andreas's Desktop.
+- **Checks done before the upload (confirmed by Andreas, 3 Dec):** the team agreed the sale-week plan, and the dashboard link was opened in a private browser window.
+- **Still to do:** prepare the presentation (4 Dec).
 - **The v1 upload (24 Nov) is still unconfirmed.** Nobody has recorded whether, when or by whom it was uploaded.
 - **Final data:** saved 3 Dec, 14:10 (`data/snapshot-2026-12-03/`), all 357 calls transcribed. See "Update 3 Dec 2026" below.
 
@@ -266,14 +268,14 @@ Not proposed for the sale: 17:00 pickup, depot drive (€15 a day), van, or Nico
 - [ ] Compare the PDF with Michalis's draft and any team diagrams, which weren't available when it was made.
 - [x] Save new data, transcribe the 46 new calls and compare old with new (done 29 Nov).
 - [x] Take the final snapshot, transcribe the new calls and rerun the comparison (done 3 Dec).
-- [ ] Agree Stage 1 and the sale-week add-on as a team.
+- [x] Agree Stage 1 and the sale-week add-on as a team (done before the 3 Dec upload).
 - [x] Build the v2 dashboard with the final data and the cost and benefit analysis (done 3 Dec).
 - [x] Share the v2 dashboard (public since 3 Dec).
 - [x] Save an offline copy of the v2 dashboard (done 3 Dec).
 - [x] Make the GitHub repo, add the teammates and make it public (done 3 Dec).
 - [x] Decide the final upload: v2 PDF, v2 dashboard link and the GitHub repo (decided 3 Dec).
-- [ ] Test the v2 dashboard link in a private browser window.
-- [ ] Upload the final submission (4 Dec) and record who uploaded it and when.
+- [x] Test the v2 dashboard link in a private browser window (done before the 3 Dec upload).
+- [x] Upload the final submission (done by Andreas, 3 Dec, by about 17:51).
 - [x] Make v2 of the PDF (`build_v2.py`) and list what changed since v1 and why (done 3 Dec, page 4). v1 unchanged.
 - [x] Team names: not needed (decided 3 Dec).
 - [x] Publish a full findings page with the no-extra-pay cost and benefit (done 21 Nov).
