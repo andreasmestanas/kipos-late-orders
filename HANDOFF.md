@@ -4,7 +4,7 @@ Last updated 3 Dec 2026. Read this first if you're picking the work up, whether 
 
 ## Current status (3 Dec 2026)
 
-- **Final presentation: 4 Dec 2026 (tomorrow).** **v2 PDF made 3 Dec:** `submission/Kipos_Team3_Recommendation_v2.pdf` (7 pages: recommendation, plan and money, Black Week sale with the sale-week plan, what changed since v1, both process diagrams, method and assumptions). Built by `submission/build_v2.py` with the final 3 Dec data. It presents the sale-week plan as our proposal, so **the team still has to agree it**. It has no team names yet. It links the v2 dashboard, which is public.
+- **Final presentation: 4 Dec 2026 (tomorrow).** **v2 PDF made 3 Dec:** `submission/Kipos_Team3_Recommendation_v2.pdf` (7 pages: recommendation, plan and money, Black Week sale with the sale-week plan, what changed since v1, both process diagrams, method and assumptions). Built by `submission/build_v2.py` with the final 3 Dec data. It presents the sale-week plan as our proposal, so **the team still has to agree it**. It links the v2 dashboard, which is public.
 - **New v2 dashboard made 3 Dec:** https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL ("Kipos Late Orders"). It uses the final 3 Dec data and includes the full cost and benefit analysis. **Public since 3 Dec (anyone with the link; checked 3 Dec).** The v1 dashboard (`…BaS7nyqXyJKig5mUdXyLsW`) is unchanged, as the baseline. Decide which link goes to the final upload.
 - **Final data saved 3 Dec, 14:10** (`data/snapshot-2026-12-03/`), all 357 calls transcribed, and compared with 29 Nov. See "Update 3 Dec 2026" below. **Use these figures for v2.** The team hasn't reviewed the sale conclusions or the sale-week proposal yet.
 - **The v1 upload is still unconfirmed.** The deadline has passed and nobody has recorded whether, when or by whom it was uploaded.
@@ -262,14 +262,14 @@ Not proposed for the sale: 17:00 pickup, depot drive (€15 a day), van, or Nico
 - [x] Share the v2 dashboard (public since 3 Dec).
 - [ ] Test the v2 dashboard link in a private browser window, and decide whether it replaces the v1 link in the final upload.
 - [x] Make v2 of the PDF (`build_v2.py`) and list what changed since v1 and why (done 3 Dec, page 4). v1 unchanged.
-- [ ] Add team names to the v2 PDF and README if the course requires them.
+- [x] Team names: not needed (decided 3 Dec).
 - [x] Publish a full findings page with the no-extra-pay cost and benefit (done 21 Nov).
 - [ ] Share the findings page with the team.
 - [ ] If the van stays under discussion, state the missing route, insurance, repair and contract figures as limits, since they can't be obtained from the fictional shop.
 - [x] Save a fresh data snapshot and the call transcripts (done 21 Nov, in `data/snapshot-2026-11-21/`).
 - [ ] Re-measure November once its orders have been delivered.
 - [x] Build the dashboard with weekly late %, late % by order type, causes and options, and save an offline copy (done 23 Nov).
-- [ ] Draft 1's remaining open item: team names. The v1 PDF covers the swim-lane appendices, the 2-page recommendation and the €90 website-text assumption.
+- [x] Draft 1's remaining open item: team names (not needed, decided 3 Dec). The v1 PDF covers the swim-lane appendices, the 2-page recommendation and the €90 website-text assumption.
 
 ## GitHub repository (3 Dec 2026)
 
