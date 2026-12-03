@@ -44,7 +44,7 @@ The full diary of what we found and decided, with every number, is in **[HANDOFF
 ## Dashboards
 
 - v1 (data from 1 Sep to 21 Nov): https://claude.ai/artifact/BaS7nyqXyJKig5mUdXyLsW (an offline copy is in `submission/`)
-- v2 (final 3 Dec data): https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL
+- v2 (final 3 Dec data): https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL (an offline copy is in `submission/Kipos_Team3_Dashboard_v2.html`; it opens with a double-click)
 
 ## Repository layout
 
