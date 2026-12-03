@@ -28,6 +28,7 @@ Each step below is one commit in this repository, dated when the work was done.
 | 3 Dec 2026 | 6. Second version (v2) dashboard | Built the summary tables for the new dashboard with the final data and the full cost and benefit analysis. | `submission/build_dashboard_v2_data.py`, `submission/dashboard_data_v2/` |
 | 3 Dec 2026 | 7. Write-up | Added this README and the full project log. | `README.md`, `HANDOFF.md` |
 | 3 Dec 2026 | 8. Final version (v2) PDF | Rebuilt the recommendation with the final data. Added a page on the Black Week sale with a sale-week plan, and a page listing every figure that changed since v1 and why. | `submission/Kipos_Team3_Recommendation_v2.pdf`, `submission/build_v2.py` |
+| 3 Dec 2026 | 9. Offline copy of the v2 dashboard | Saved the v2 dashboard as one HTML file that opens with a double-click, like the v1 copy. | `submission/Kipos_Team3_Dashboard_v2.html`, `submission/build_dashboard_v2_offline.py` |
 
 The full diary of what we found and decided, with every number, is in **[HANDOFF.md](HANDOFF.md)**.
 
