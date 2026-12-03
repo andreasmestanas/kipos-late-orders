@@ -2,11 +2,15 @@
 
 Kipos Home is a fictional garden and home shop in Ypsonas, Limassol, made up for the course. Its website promises **"delivery in 1–2 working days anywhere in Cyprus"**, but about 1 in 5 orders arrives later than that. Our job was to find out why and recommend a fix, with costs.
 
+**Final report:** [`submission/Kipos_Team3_Recommendation_v2.pdf`](submission/Kipos_Team3_Recommendation_v2.pdf) (7 pages). The first version is kept unchanged next to it.
+
 **Our answer:** most of the delay happens inside the shop, not with the courier. We recommend **Stage 1**:
 
 1. Check the bank for transfers at 14:00, before the 15:00 courier pickup (today it's done at about 16:20).
 2. Read phone numbers back to customers who order by phone or Viber.
 3. Show honest delivery times for big items (ladders, heaters, furniture and so on).
+
+For sale weeks we add a **sale-week plan**: shop collection for Limassol customers, an early warning to both couriers, a longer delivery promise during the sale and the week after, and a stock check of sale products.
 
 Stage 1 prevents about **65 late orders a month** and roughly pays for itself (about +€924 in year 1, range €248 to €1,686).
 
@@ -23,6 +27,7 @@ Each step below is one commit in this repository, dated when the work was done.
 | 3 Dec 2026 | 5. Final data | Took the final data after the whole sale and transcribed the last calls (357 in total). Reran every comparison. | `analysis/comparison_29nov_vs_3dec.md`, `analysis/scripts/*_3dec.py`, `analysis/scripts/transcribe_calls.py` |
 | 3 Dec 2026 | 6. Second version (v2) dashboard | Built the summary tables for the new dashboard with the final data and the full cost and benefit analysis. | `submission/build_dashboard_v2_data.py`, `submission/dashboard_data_v2/` |
 | 3 Dec 2026 | 7. Write-up | Added this README and the full project log. | `README.md`, `HANDOFF.md` |
+| 3 Dec 2026 | 8. Final version (v2) PDF | Rebuilt the recommendation with the final data. Added a page on the Black Week sale with a sale-week plan, and a page listing every figure that changed since v1 and why. | `submission/Kipos_Team3_Recommendation_v2.pdf`, `submission/build_v2.py` |
 
 The full diary of what we found and decided, with every number, is in **[HANDOFF.md](HANDOFF.md)**.
 
@@ -48,13 +53,13 @@ analysis/                 findings, comparisons and the scripts behind them
   lateness_check.py       the lateness rule and monthly late shares
   scripts/                event-log, call, cost and Black Week scripts (see its README)
   scripts/plan_model/     the model that tests each fix
-submission/               what we hand in: PDF, dashboards and their data
+submission/               what we hand in: v1 and v2 PDFs, dashboards and their data
 HANDOFF.md                full project log
 ```
 
 ## How to rerun
 
-The scripts use the Python standard library only (no pandas). The PDF builder needs `reportlab`.
+The scripts use the Python standard library only (no pandas). The PDF builders need `reportlab` (`pip install -r requirements.txt`).
 
 1. Get a team API key and save it in a file outside this folder, for example `~/Downloads/kipos.env`, as `KIPOS_API_KEY=...`.
 2. Download the data from `https://kipos-home.vercel.app/api/v1` (add `?format=csv` to list endpoints) into `data/`.

@@ -1,0 +1,2 @@
+# Only needed to rebuild the PDFs (submission/build_v1.py, build_v2.py). The analysis scripts use the standard library.
+reportlab>=4.0

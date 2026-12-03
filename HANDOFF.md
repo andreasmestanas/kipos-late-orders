@@ -4,7 +4,7 @@ Last updated 3 Dec 2026. Read this first if you're picking the work up, whether 
 
 ## Current status (3 Dec 2026)
 
-- **Final presentation: 4 Dec 2026 (tomorrow).** v2 of the PDF is not started and still uses 21 Nov data.
+- **Final presentation: 4 Dec 2026 (tomorrow).** **v2 PDF made 3 Dec:** `submission/Kipos_Team3_Recommendation_v2.pdf` (7 pages: recommendation, plan and money, Black Week sale with the sale-week plan, what changed since v1, both process diagrams, method and assumptions). Built by `submission/build_v2.py` with the final 3 Dec data. It presents the sale-week plan as our proposal, so **the team still has to agree it**. It has no team names yet. It links the v2 dashboard, which is still private.
 - **New v2 dashboard made 3 Dec:** https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL ("Kipos Late Orders"). It uses the final 3 Dec data and includes the full cost and benefit analysis. **It is private until shared from its Share menu, and it hasn't been shared yet.** The v1 dashboard (`…BaS7nyqXyJKig5mUdXyLsW`) is unchanged, as the baseline. Decide which link goes to the final upload.
 - **Final data saved 3 Dec, 14:10** (`data/snapshot-2026-12-03/`), all 357 calls transcribed, and compared with 29 Nov. See "Update 3 Dec 2026" below. **Use these figures for v2.** The team hasn't reviewed the sale conclusions or the sale-week proposal yet.
 - **The v1 upload is still unconfirmed.** The deadline has passed and nobody has recorded whether, when or by whom it was uploaded.
@@ -55,6 +55,8 @@ Michalis Kalli has a draft recommendation addressed to Andreas Kyriakou, "Late o
 | `analysis/cost_benefit.md` | Full cost and benefit analysis (21 Nov). No personal data. |
 | `analysis/late_order_costs.csv` | Estimated cost of each of the 598 late orders (21 Nov). Order numbers only, no customer details. |
 | `submission/Kipos_Team3_Recommendation_v1.pdf` | **First-version PDF for the 24 Nov upload.** Uses data from 1 Sep to 21 Nov 2026. No customer names, phone numbers, emails or order numbers. Keep it unchanged as the baseline for 4 Dec. |
+| `submission/Kipos_Team3_Recommendation_v2.pdf`, `submission/build_v2.py` | **Final-version PDF (3 Dec data)** and its builder. New figures checked on the 3 Dec snapshot: 63 stuck orders (€4,222 prepaid, 15 cash on delivery worth €480), 14 shared-tracking pairs (6 with a transfer confirmed on both; the same method gives 10 and 5 on 21 Nov), normal-week entry medians 2.6 h phone and 15.7 h Viber, normal-week failed deliveries 164 (5.0%; 80.8% late against 15.1%). |
+| `requirements.txt` | `reportlab`, needed only for the PDF builders. |
 | `submission/build_v1.py` | Builds that PDF. Needs `reportlab` and macOS Arial; reportlab isn't installed in the system Python, so use a virtual environment. Copy it to `build_v2.py` for the next version so v1 stays reproducible. |
 | `submission/Kipos_Team3_Dashboard_v1.html` | Offline copy of the v1 dashboard. Opens with a double-click. Keep it unchanged as the baseline for 4 Dec, even after the online dashboard is updated. |
 | `submission/dashboard_data/` | The five summary tables behind the dashboard (monthly, weekly, order type, causes, options). Counts only, with no customer details. |
@@ -257,7 +259,8 @@ Not proposed for the sale: 17:00 pickup, depot drive (€15 a day), van, or Nico
 - [ ] Agree Stage 1 and the sale-week add-on as a team.
 - [x] Build the v2 dashboard with the final data and the cost and benefit analysis (done 3 Dec).
 - [ ] Share the v2 dashboard (Share menu), test it in a private browser window, and decide whether it replaces the v1 link in the final upload.
-- [ ] Make v2 of the PDF (`build_v2.py`) and list what changed since v1 and why. Keep v1 unchanged.
+- [x] Make v2 of the PDF (`build_v2.py`) and list what changed since v1 and why (done 3 Dec, page 4). v1 unchanged.
+- [ ] Add team names to the v2 PDF and README if the course requires them.
 - [x] Publish a full findings page with the no-extra-pay cost and benefit (done 21 Nov).
 - [ ] Share the findings page with the team.
 - [ ] If the van stays under discussion, state the missing route, insurance, repair and contract figures as limits, since they can't be obtained from the fictional shop.
