@@ -4,8 +4,8 @@ Last updated 3 Dec 2026. Read this first if you're picking the work up, whether 
 
 ## Current status (3 Dec 2026)
 
-- **Final presentation: 4 Dec 2026 (tomorrow).** **v2 PDF made 3 Dec:** `submission/Kipos_Team3_Recommendation_v2.pdf` (7 pages: recommendation, plan and money, Black Week sale with the sale-week plan, what changed since v1, both process diagrams, method and assumptions). Built by `submission/build_v2.py` with the final 3 Dec data. It presents the sale-week plan as our proposal, so **the team still has to agree it**. It has no team names yet. It links the v2 dashboard, which is still private.
-- **New v2 dashboard made 3 Dec:** https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL ("Kipos Late Orders"). It uses the final 3 Dec data and includes the full cost and benefit analysis. **It is private until shared from its Share menu, and it hasn't been shared yet.** The v1 dashboard (`…BaS7nyqXyJKig5mUdXyLsW`) is unchanged, as the baseline. Decide which link goes to the final upload.
+- **Final presentation: 4 Dec 2026 (tomorrow).** **v2 PDF made 3 Dec:** `submission/Kipos_Team3_Recommendation_v2.pdf` (7 pages: recommendation, plan and money, Black Week sale with the sale-week plan, what changed since v1, both process diagrams, method and assumptions). Built by `submission/build_v2.py` with the final 3 Dec data. It presents the sale-week plan as our proposal, so **the team still has to agree it**. It has no team names yet. It links the v2 dashboard, which is public.
+- **New v2 dashboard made 3 Dec:** https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL ("Kipos Late Orders"). It uses the final 3 Dec data and includes the full cost and benefit analysis. **Public since 3 Dec (anyone with the link; checked 3 Dec).** The v1 dashboard (`…BaS7nyqXyJKig5mUdXyLsW`) is unchanged, as the baseline. Decide which link goes to the final upload.
 - **Final data saved 3 Dec, 14:10** (`data/snapshot-2026-12-03/`), all 357 calls transcribed, and compared with 29 Nov. See "Update 3 Dec 2026" below. **Use these figures for v2.** The team hasn't reviewed the sale conclusions or the sale-week proposal yet.
 - **The v1 upload is still unconfirmed.** The deadline has passed and nobody has recorded whether, when or by whom it was uploaded.
 
@@ -159,7 +159,7 @@ The v1 PDF deliberately stays on the 21 Nov data. The live data was compared on 
 
 ## v2 dashboard (3 Dec 2026)
 
-https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL. It is private until shared.
+https://claude.ai/artifact/HBFfFyUrt9MBmy3VRVHtJL. Public since 3 Dec (anyone with the link).
 
 - **Sections:**
   - headline tiles
@@ -259,7 +259,8 @@ Not proposed for the sale: 17:00 pickup, depot drive (€15 a day), van, or Nico
 - [x] Take the final snapshot, transcribe the new calls and rerun the comparison (done 3 Dec).
 - [ ] Agree Stage 1 and the sale-week add-on as a team.
 - [x] Build the v2 dashboard with the final data and the cost and benefit analysis (done 3 Dec).
-- [ ] Share the v2 dashboard (Share menu), test it in a private browser window, and decide whether it replaces the v1 link in the final upload.
+- [x] Share the v2 dashboard (public since 3 Dec).
+- [ ] Test the v2 dashboard link in a private browser window, and decide whether it replaces the v1 link in the final upload.
 - [x] Make v2 of the PDF (`build_v2.py`) and list what changed since v1 and why (done 3 Dec, page 4). v1 unchanged.
 - [ ] Add team names to the v2 PDF and README if the course requires them.
 - [x] Publish a full findings page with the no-extra-pay cost and benefit (done 21 Nov).
