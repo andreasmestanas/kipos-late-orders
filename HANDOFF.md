@@ -62,6 +62,7 @@ Michalis Kalli has a draft recommendation addressed to Andreas Kyriakou, "Late o
 | `submission/dashboard_data_v2/` | Those 14 tables, as JSON (`{rows, meta}`). Counts only, with no customer details. They are uploaded to the v2 dashboard as its data. |
 | `submission/build_dashboard_data.py` | Rebuilds those tables from the 21 Nov snapshot. Run it from the `project` folder with `python3 -B -I submission/build_dashboard_data.py`. For newer data, change the snapshot folder and its built-in check of the Sep, Oct and Nov totals. |
 | `kipos.env.textClipping` | Useless leftover (it only contains the word "kipos.env"). Safe to delete. |
+| `README.md`, `.gitignore` | Front page of the GitHub repository and the list of files git must skip (`data/`, keys, clutter). |
 
 ## Lateness rule used
 
@@ -264,6 +265,14 @@ Not proposed for the sale: 17:00 pickup, depot drive (€15 a day), van, or Nico
 - [ ] Re-measure November once its orders have been delivered.
 - [x] Build the dashboard with weekly late %, late % by order type, causes and options, and save an offline copy (done 23 Nov).
 - [ ] Draft 1's remaining open item: team names. The v1 PDF covers the swim-lane appendices, the 2-page recommendation and the €90 website-text assumption.
+
+## GitHub repository (3 Dec 2026)
+
+- **Private repo:** https://github.com/andreasmestanas/kipos-late-orders. It's for the course submission. Add the teacher or teammates as collaborators (Settings → Collaborators) if they need to open it.
+- **It has its own git folder in `project/`,** separate from the parent `bpa347` slides repo. Commits are OK here; the parent repo still gets no commits.
+- **One commit per step (1 to 7).** Each is dated when its files were last changed. Earlier drafts of a file weren't saved, so each commit holds the final version of its files.
+- **`data/` is ignored on purpose** (personal data). Before committing, check with `git status` that nothing from `data/` or any `.env` file shows up.
+- To add later work (such as the v2 PDF): `git add <files>`, `git commit -m "Step 8: ..."`, `git push`.
 
 ## Watch out
 
